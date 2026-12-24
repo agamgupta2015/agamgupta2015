@@ -26,8 +26,6 @@ I build reliable AI products and<br />developer tools that solve real problems.
 
 <br />
 
-**📍 Ahmedabad, India**
-
 **✉️ agamgupta2015@gmail.com**
 
 **🔗 [LinkedIn](https://www.linkedin.com/in/agam-gupta-117660203)**
@@ -114,16 +112,16 @@ I engineer AI applications, RAG pipelines, tool-calling systems, and scalable fu
 <tr>
 <td width="34%" valign="top">
 
-**Repositories**<br />
-#  
-**Explore my public work**
+**Work Mode**<br />
+**Building**  
+Shipping useful products
 
 </td>
 <td width="33%" valign="top">
 
-**Coding Streak**<br />
-🔥  
-**Keep building**
+**Focus**<br />
+**Reliable AI**  
+Practical systems over demos
 
 </td>
 <td width="33%" valign="top">
@@ -149,7 +147,7 @@ I engineer AI applications, RAG pipelines, tool-calling systems, and scalable fu
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/agamgupta2015/Wealth-Wise"><strong>Data-Analysis-and-Visualization</strong></a><br />
+<a href="https://github.com/agamgupta2015/Wealth-Wise"><strong>WealthWise</strong></a><br />
 Financial analytics and investment intelligence with AI-assisted planning.
 
 `TypeScript` `Next.js` `AI`
@@ -157,7 +155,7 @@ Financial analytics and investment intelligence with AI-assisted planning.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/agamgupta2015/prompt-hack"><strong>Image-Analysis-Prestigious-Team</strong></a><br />
+<a href="https://github.com/agamgupta2015/prompt-hack"><strong>ARIA</strong></a><br />
 Emergency intelligence and real-world signal prioritization.
 
 `Python` `Gemini` `Systems`
@@ -167,15 +165,15 @@ Emergency intelligence and real-world signal prioritization.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/agamgupta2015/Meta-Hackthon"><strong>Safer</strong></a><br />
-Reinforcement-learning email triage environment with deterministic grading.
+<a href="https://github.com/agamgupta2015/Meta-Hackthon"><strong>Email Triage Environment</strong></a><br />
+Reinforcement-learning email triage with deterministic grading.
 
 `Python` `OpenEnv` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/agamgupta2015/SafeQbit-v2"><strong>Meta-Instraction</strong></a><br />
+<a href="https://github.com/agamgupta2015/SafeQbit-v2"><strong>SafeQbit</strong></a><br />
 Cybersecurity-focused web application for safer digital experiences.
 
 `React` `Cybersecurity` `Web`
