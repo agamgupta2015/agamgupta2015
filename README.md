@@ -1,92 +1,191 @@
 <div align="center">
 
-<img src="assets/tech-avatar.svg" width="176" height="176" alt="Agam's AG monogram" />
+<table width="980" cellpadding="0" cellspacing="12" border="0">
+<tr>
+<td width="230" valign="top">
 
-# AGAM SHARAN GUPTA
+<div>
 
-**AI Engineer** · **Full-Stack Developer** · **Systems Builder**
+<img src="assets/tech-avatar.svg" width="230" height="230" alt="Agam Sharan Gupta" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agam-gupta-117660203)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agamgupta2015@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agamgupta2015)
+### Agam Sharan Gupta
+`@agamgupta2015`
 
-```text
-$ whoami
-> building reliable AI systems, one useful product at a time.
-```
+AI Engineer · Full-Stack Developer<br />
+I build reliable AI products and<br />developer tools that solve real problems.
+
+<br />
+
+[**View Portfolio**](https://github.com/agamgupta2015)
+
+<br /><br />
+
+**1 follower** &nbsp; · &nbsp; **1 following**
 
 </div>
 
-## About
+<br />
 
-I design and ship intelligent products where AI, software engineering, and real-world constraints meet. My work spans **RAG pipelines, MCP tool-calling systems, applied machine learning, and scalable full-stack applications**.
+**📍 Ahmedabad, India**
 
-```python
-focus = {
-    "ai": ["agents", "RAG", "human-in-the-loop"],
-    "software": ["React", "Next.js", "Python", "Node.js"],
-    "principles": ["measurable", "explainable", "dependable"],
-}
-```
+**✉️ agamgupta2015@gmail.com**
 
-## Featured Projects
+**🔗 [LinkedIn](https://www.linkedin.com/in/agam-gupta-117660203)**
 
-<table>
+**💻 AI · Systems · Full-Stack**
+
+</td>
+<td width="750" valign="top">
+
+### Full Stack Developer
+
+<img src="assets/tech-avatar.svg" width="56" height="56" align="left" style="margin-right:12px" alt="AG" />
+
+## Hi, I'm Agam Gupta.
+
+Building fast, reliable products with AI, Python, and TypeScript.<br />
+Exploring better ways to turn complex systems into simple experiences.
+
+<br />
+
+<table width="100%" cellpadding="14" cellspacing="8" border="0">
 <tr>
-<td width="50%" valign="top">
+<td width="66%" valign="top">
 
-### [WealthWise](https://github.com/agamgupta2015/Wealth-Wise)
+### About Me
 
-AI-powered financial wellness and investment planning with deterministic simulations, RAG, and human-approved workflows.
+I engineer AI applications, RAG pipelines, tool-calling systems, and scalable full-stack products. I care about measurable outcomes, deterministic fallbacks, thoughtful UX, and systems that remain useful after the demo.
 
-`Next.js` `TypeScript` `MongoDB` `OpenAI` `MCP`
-
-</td>
-<td width="50%" valign="top">
-
-### [ARIA](https://github.com/agamgupta2015/prompt-hack)
-
-Emergency intelligence that turns chaotic real-world signals into prioritized, actionable decisions.
-
-`Gemini` `Structured Output` `Decision Systems`
+<code>AI</code> <code>RAG</code> <code>Agents</code> <code>Python</code> <code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>MongoDB</code>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
-### [Email Triage Environment](https://github.com/agamgupta2015/Meta-Hackthon)
+### Dev Quote
 
-A reinforcement-learning environment for inbox classification, routing, escalation, and response drafting.
+> “First, solve the problem.<br />Then, write the code.”
 
-`Python` `OpenEnv` `Docker` `Deterministic Grading`
-
-</td>
-<td width="50%" valign="top">
-
-### [SafeQbit](https://github.com/agamgupta2015/SafeQbit-v2)
-
-A cybersecurity-focused web application exploring safer digital experiences.
-
-[Live demo](https://safe-qbit-v2.vercel.app) · `React` `Cybersecurity`
+— John Johnson
 
 </td>
 </tr>
 </table>
 
-## Tech Stack
+### Technologies & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,react,nextjs,nodejs,mongodb,docker,linux,gcp&theme=dark&perline=10" alt="Core technology stack" />
+<table width="100%" cellpadding="12" cellspacing="8" border="0">
+<tr>
+<td width="50%" valign="top">
+
+**Frontend**
+
+`React` `Next.js` `TypeScript` `JavaScript` `HTML` `CSS`
+
+</td>
+<td width="50%" valign="top">
+
+**Backend & AI**
+
+`Python` `Node.js` `OpenAI` `Gemini` `RAG` `MCP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Data & Cloud**
+
+`MongoDB` `Google Cloud` `Docker` `Linux`
+
+</td>
+<td width="50%" valign="top">
+
+**Languages**
+
+`C++` `Python` `TypeScript` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+### GitHub Statistics
+
+<table width="100%" cellpadding="14" cellspacing="8" border="0">
+<tr>
+<td width="34%" valign="top">
+
+**Repositories**<br />
+#  
+**Explore my public work**
+
+</td>
+<td width="33%" valign="top">
+
+**Coding Streak**<br />
+🔥  
+**Keep building**
+
+</td>
+<td width="33%" valign="top">
+
+**Top Languages**
+
+**Python**<br />
+**TypeScript**<br />
+**JavaScript**
+
+</td>
+</tr>
+</table>
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=agamgupta2015&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=334155&rank_icon=github" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agamgupta2015&layout=compact&theme=transparent&hide_border=true&title_color=2563eb&text_color=334155&langs_count=6" alt="Top languages" />
 </p>
 
-## GitHub Activity
+### Featured Repositories
 
-<p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=agamgupta2015&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agamgupta2015&layout=compact&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&langs_count=6" alt="Top languages" />
-</p>
+<table width="100%" cellpadding="12" cellspacing="8" border="0">
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=agamgupta2015&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+<a href="https://github.com/agamgupta2015/Wealth-Wise"><strong>Data-Analysis-and-Visualization</strong></a><br />
+Financial analytics and investment intelligence with AI-assisted planning.
+
+`TypeScript` `Next.js` `AI`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/agamgupta2015/prompt-hack"><strong>Image-Analysis-Prestigious-Team</strong></a><br />
+Emergency intelligence and real-world signal prioritization.
+
+`Python` `Gemini` `Systems`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/agamgupta2015/Meta-Hackthon"><strong>Safer</strong></a><br />
+Reinforcement-learning email triage environment with deterministic grading.
+
+`Python` `OpenEnv` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/agamgupta2015/SafeQbit-v2"><strong>Meta-Instraction</strong></a><br />
+Cybersecurity-focused web application for safer digital experiences.
+
+`React` `Cybersecurity` `Web`
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+</div>
