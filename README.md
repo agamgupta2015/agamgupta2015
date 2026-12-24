@@ -2,37 +2,6 @@
 
 <table width="980" cellpadding="0" cellspacing="12" border="0">
 <tr>
-<td width="230" valign="top">
-
-<div>
-
-<img src="assets/tech-avatar.svg" width="230" height="230" alt="Agam Sharan Gupta" />
-
-### Agam Sharan Gupta
-`@agamgupta2015`
-
-AI Engineer · Full-Stack Developer<br />
-I build reliable AI products and<br />developer tools that solve real problems.
-
-<br />
-
-[**View Portfolio**](https://github.com/agamgupta2015)
-
-<br /><br />
-
-**1 follower** &nbsp; · &nbsp; **1 following**
-
-</div>
-
-<br />
-
-**✉️ agamgupta2015@gmail.com**
-
-**🔗 [LinkedIn](https://www.linkedin.com/in/agam-gupta-117660203)**
-
-**💻 AI · Systems · Full-Stack**
-
-</td>
 <td width="750" valign="top">
 
 ### Full Stack Developer
