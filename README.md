@@ -1,30 +1,32 @@
 <div align="center">
 
-<img src="assets/tech-avatar.svg" width="176" height="176" alt="Agam's AG monogram" />
+<img src="assets/tech-avatar.svg" width="176" height="176" alt="AG monogram avatar" />
 
-# AGAM SHARAN GUPTA
+# Agam Sharan Gupta
 
-**AI Engineer** · **Full-Stack Developer** · **Systems Builder**
+**AI Engineer** · **Full-Stack Developer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agam-gupta-117660203)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agamgupta2015@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agamgupta2015)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agamgupta2015)
 
 ```text
 $ whoami
-> building reliable AI systems, one useful product at a time.
+agamgupta2015
+$ cat focus.txt
+Building reliable AI systems, one useful product at a time.
 ```
 
 </div>
 
 ## About
 
-I design and ship intelligent products where AI, software engineering, and real-world constraints meet. My work spans **RAG pipelines, MCP tool-calling systems, applied machine learning, and scalable full-stack applications**.
+I design and ship AI products that have to work under real-world constraints. My work covers **RAG pipelines, MCP tool-calling systems, applied machine learning and full-stack web applications**.
 
 ```python
 focus = {
-    "ai": ["agents", "RAG", "human-in-the-loop"],
-    "software": ["React", "Next.js", "Python", "Node.js"],
+    "ai": ["agents", "RAG", "MCP tool calling", "human-in-the-loop"],
+    "software": ["React", "Next.js", "TypeScript", "Python", "Node.js"],
     "principles": ["measurable", "explainable", "dependable"],
 }
 ```
@@ -37,7 +39,7 @@ focus = {
 
 ### [WealthWise](https://github.com/agamgupta2015/Wealth-Wise)
 
-AI-powered financial wellness and investment planning with deterministic simulations, RAG, and human-approved workflows.
+AI-assisted financial wellness and investment planning, with deterministic simulations, RAG and human-approved workflows.
 
 `Next.js` `TypeScript` `MongoDB` `OpenAI` `MCP`
 
@@ -46,7 +48,7 @@ AI-powered financial wellness and investment planning with deterministic simulat
 
 ### [ARIA](https://github.com/agamgupta2015/prompt-hack)
 
-Emergency intelligence that turns chaotic real-world signals into prioritized, actionable decisions.
+Emergency-response assistant that turns noisy real-world signals into prioritised, actionable decisions.
 
 `Gemini` `Structured Output` `Decision Systems`
 
@@ -57,7 +59,7 @@ Emergency intelligence that turns chaotic real-world signals into prioritized, a
 
 ### [Email Triage Environment](https://github.com/agamgupta2015/Meta-Hackthon)
 
-A reinforcement-learning environment for inbox classification, routing, escalation, and response drafting.
+A reinforcement-learning environment for inbox classification, routing, escalation and response drafting.
 
 `Python` `OpenEnv` `Docker` `Deterministic Grading`
 
@@ -66,7 +68,7 @@ A reinforcement-learning environment for inbox classification, routing, escalati
 
 ### [SafeQbit](https://github.com/agamgupta2015/SafeQbit-v2)
 
-A cybersecurity-focused web application exploring safer digital experiences.
+A cybersecurity web app that <!-- say what it actually does, e.g. "checks URLs for phishing" -->.
 
 [Live demo](https://safe-qbit-v2.vercel.app) · `React` `Cybersecurity`
 
@@ -77,14 +79,14 @@ A cybersecurity-focused web application exploring safer digital experiences.
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,react,nextjs,nodejs,mongodb,docker,linux,gcp&theme=dark&perline=10" alt="Core technology stack" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,react,nextjs,nodejs,mongodb,docker,linux,gcp&theme=dark&perline=11" alt="Python, TypeScript, JavaScript, C++, React, Next.js, Node.js, MongoDB, Docker, Linux, Google Cloud" />
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=agamgupta2015&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agamgupta2015&layout=compact&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=agamgupta2015&show_icons=true&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub stats for agamgupta2015" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agamgupta2015&layout=compact&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&langs_count=6" alt="Most-used languages for agamgupta2015" />
 </p>
 
 <p align="center">
